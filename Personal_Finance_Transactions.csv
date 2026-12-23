@@ -1,0 +1,239 @@
+Transaction_ID,Date,Description,Type,Category,Amount_PKR,Payment_Method
+T0001,2025-01-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0002,2025-01-06,Groceries,Expense,Food,6834,Cash
+T0003,2025-01-23,Medical / pharmacy,Expense,Health,697,Debit Card
+T0004,2025-01-11,Clothing,Expense,Shopping,2580,Debit Card
+T0005,2025-01-14,Electricity / utilities,Expense,Bills,6940,Bank Transfer
+T0006,2025-01-12,Electricity / utilities,Expense,Bills,8497,Bank Transfer
+T0007,2025-01-03,Entertainment,Expense,Entertainment,2811,Cash
+T0008,2025-01-16,Groceries,Expense,Food,9338,Cash
+T0009,2025-01-20,Clothing,Expense,Shopping,3781,Debit Card
+T0010,2025-01-10,Fuel / transport,Expense,Transport,4167,Cash
+T0011,2025-01-09,Groceries,Expense,Food,6848,Debit Card
+T0012,2025-01-13,Course fee,Expense,Education,2542,Debit Card
+T0013,2025-01-08,Household items,Expense,Household,1519,Debit Card
+T0014,2025-01-26,Medical / pharmacy,Expense,Health,2641,Cash
+T0015,2025-01-07,Medical / pharmacy,Expense,Health,1521,Debit Card
+T0016,2025-01-19,Medical / pharmacy,Expense,Health,3514,Debit Card
+T0017,2025-01-04,Medical / pharmacy,Expense,Health,2467,Cash
+T0018,2025-01-24,Course fee,Expense,,6080,Bank Transfer
+T0019,2025-01-15,Restaurant,Expense,Food,3451,Cash
+T0020,2025-02-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0021,2025-02-15,Freelance project,Income,Freelancing,13310,Bank Transfer
+T0022,2025-02-05,Medical / pharmacy,Expense,Health,1465,Cash
+T0023,2025-02-17,Entertainment,Expense,Entertainment,1903,Debit Card
+T0024,2025-02-22,Electricity / utilities,Expense,Bills,8047,Bank Transfer
+T0025,2025-02-14,Entertainment,Expense,Entertainment,893,Cash
+T0026,2025-02-26,Entertainment,Expense,Entertainment,3019,Cash
+T0027,2025-02-10,Mobile and internet,Expense,Bills,3683,Bank Transfer
+T0028,2025-02-07,Entertainment,Expense,Entertainment,3278,Cash
+T0029,2025-02-02,Fuel / transport,Expense,Transport,4454,Debit Card
+T0030,2025-02-12,Fuel / transport,Expense,Transport,3068,Debit Card
+T0031,2025-02-09,Clothing,Expense,Shopping,5035,Debit Card
+T0032,2025-02-24,Clothing,Expense,Shopping,8473,Debit Card
+T0033,2025-02-16,Restaurant,Expense,Food,2432,Cash
+T0034,2025-02-23,Entertainment,Expense,Entertainment,1928,Debit Card
+T0035,2025-02-18,Restaurant,Expense,Food,2124,Cash
+T0036,2025-02-04,Entertainment,Expense,Entertainment,1702,Cash
+T0037,2025-02-08,Groceries,Expense,Food,5030,Cash
+T0038,2025-02-19,Medical / pharmacy,Expense,Health,3972,Debit Card
+T0039,2025-02-25,Medical / pharmacy,Expense,Health,3636,Cash
+T0040,2025-03-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0041,2025-03-10,Family allowance,Income,Allowance,12000,Cash
+T0042,2025-03-10,Medical / pharmacy,Expense,Health,1295,Cash
+T0043,2025-03-05,Restaurant,Expense,Food,3999,Cash
+T0044,2025-03-26,Household items,Expense,Household,4034,Cash
+T0045,2025-03-03,Course fee,Expense,Education,5457,Bank Transfer
+T0046,2025-03-07,Household items,Expense,Household,2728,Cash
+T0047,2025-03-18,Restaurant,Expense,Food,3196,Cash
+T0048,2025-03-20,Electricity / utilities,Expense,Bills,6297,Bank Transfer
+T0049,2025-03-25,Clothing,Expense,Shopping,2162,Debit Card
+T0050,2025-03-27,Electricity / utilities,Expense,Bills,6587,Bank Transfer
+T0051,2025-03-22,Electricity / utilities,Expense,Bills,3048,Bank Transfer
+T0052,2025-03-14,Restaurant,Expense,Food,3651,Cash
+T0053,2025-03-15,Mobile and internet,Expense,Bills,3531,Bank Transfer
+T0054,2025-03-23,Fuel / transport,Expense,Transport,3307,Cash
+T0055,2025-03-02,Mobile and internet,Expense,Bills,2214,Bank Transfer
+T0056,2025-03-06,Clothing,Expense,Shopping,6124,Cash
+T0057,2025-03-21,Clothing,Expense,Shopping,6244,Cash
+T0058,2025-03-16,Clothing,Expense,Shopping,2726,Debit Card
+T0059,2025-03-08,Mobile and internet,Expense,Bills,3546,Bank Transfer
+T0060,2025-04-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0061,2025-04-15,Freelance project,Income,Freelancing,13100,Bank Transfer
+T0062,2025-04-18,Household items,Expense,Household,3921,Debit Card
+T0063,2025-04-20,Household items,Expense,Household,4755,Debit Card
+T0064,2025-04-16,Course fee,Expense,Education,3264,Debit Card
+T0065,2025-04-21,,Expense,Bills,6495,Bank Transfer
+T0066,2025-04-25,Mobile and internet,Expense,Bills,3816,Debit Card
+T0067,2025-04-12,Clothing,Expense,Shopping,3111,Cash
+T0068,2025-04-14,Course fee,Expense,Education,1705,Debit Card
+T0069,2025-04-24,Fuel / transport,Expense,Transport,4997,Debit Card
+T0070,2025-04-07,Groceries,Expense,Food,6354,Cash
+T0071,2025-04-04,Restaurant,Expense,Food,3905,Cash
+T0072,2025-04-13,Household items,Expense,Household,4233,Debit Card
+T0073,2025-04-08,Electricity / utilities,Expense,Bills,4561,Bank Transfer
+T0074,2025-04-17,Electricity / utilities,Expense,Bills,3818,Bank Transfer
+T0075,2025-04-22,Electricity / utilities,Expense,Bills,8694,Bank Transfer
+T0076,2025-04-09,Medical / pharmacy,Expense,Health,3357,Cash
+T0077,2025-04-23,Groceries,Expense,Food,7609,Debit Card
+T0078,2025-04-10,Groceries,Expense,Food,9028,Cash
+T0079,2025-04-06,Fuel / transport,Expense,Transport,6962,Debit Card
+T0080,2025-05-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0081,2025-05-26,Restaurant,Expense,Food,3721,Cash
+T0082,2025-05-03,Restaurant,Expense,Food,4402,Cash
+T0083,2025-05-14,Course fee,Expense,Education,4254,Debit Card
+T0084,2025-05-20,Groceries,Expense,Food,5219,Debit Card
+T0085,2025-05-07,Fuel / transport,Expense,Transport,2562,Cash
+T0086,2025-05-27,Electricity / utilities,Expense,Bills,3992,Bank Transfer
+T0087,2025-05-08,Household items,Expense,Household,2117,Cash
+T0088,2025-05-16,Household items,Expense,Household,1071,Debit Card
+T0089,2025-05-15,Restaurant,Expense,Food,4393,Cash
+T0090,2025-05-11,Entertainment,Expense,Entertainment,1600,Debit Card
+T0091,2025-05-23,Groceries,Expense,Food,9138,Debit Card
+T0092,2025-05-17,Medical / pharmacy,Expense,Health,3948,Debit Card
+T0093,2025-05-25,Entertainment,Expense,Entertainment,1926,Cash
+T0094,2025-05-24,Entertainment,Expense,Entertainment,3134,Debit Card
+T0095,2025-05-09,Fuel / transport,Expense,Transport,2612,Debit Card
+T0096,2025-05-05,Entertainment,Expense,Entertainment,1027,Debit Card
+T0097,2025-05-02,Restaurant,Expense,Food,3891,Cash
+T0098,2025-05-06,Course fee,Expense,Education,3886,Debit Card
+T0099,2025-06-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0100,2025-06-15,Freelance project,Income,Freelancing,17644,Bank Transfer
+T0101,2025-06-23,Household items,Expense,Household,4733,Debit Card
+T0102,2025-06-14,Groceries,Expense,Food,8267,Debit Card
+T0103,2025-06-13,Mobile and internet,Expense,Bills,2437,bank transfer
+T0104,2025-06-02,Household items,Expense,Household,1475,Cash
+T0105,2025-06-15,Mobile and internet,Expense,Bills,3839,Bank Transfer
+T0106,2025-06-05,Restaurant,Expense,Food,1398,Debit Card
+T0107,2025-06-26,Electricity / utilities,Expense,Bills,8757,Bank Transfer
+T0108,2025-06-04,Course fee,Expense,Education,6272,Debit Card
+T0109,2025-06-08,Clothing,Expense,Shopping,4677,Debit Card
+T0110,2025-06-24,Mobile and internet,Expense,Bills,2345,Bank Transfer
+T0111,2025-06-12,Household items,Expense,Household,1946,Debit Card
+T0112,2025-06-03,Course fee,Expense,Education,5603,Bank Transfer
+T0113,2025-06-27,Fuel / transport,Expense,Transport,6175,Debit Card
+T0114,2025-06-06,Household items,Expense,Household,1421,Debit Card
+T0115,2025-06-19,Household items,Expense,Household,1266,Cash
+T0116,2025-06-22,Electricity / utilities,Expense,Bills,6364,Bank Transfer
+T0117,2025-06-20,Groceries,Expense,Food,6289,Cash
+T0118,2025-06-09,Course fee,Expense,Education,2557,Bank Transfer
+T0119,2025-07-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0120,2025-07-10,Family allowance,Income,Allowance,12000,Cash
+T0121,2025-07-13,Mobile and internet,Expense,Bills,2952,Debit Card
+T0122,2025-07-24,Mobile and internet,Expense,Bills,2023,Bank Transfer
+T0123,2025-07-15,Household items,Expense,Household,4334,Cash
+T0124,2025-07-07,Restaurant,Expense,Food,1181,Cash
+T0125,2025-07-21,Household items,Expense,Household,4700,Debit Card
+T0126,2025-07-11,Household items,Expense,Household,1396,Debit Card
+T0127,2025-07-20,Course fee,Expense,Education,6140,Bank Transfer
+T0128,2025-07-23,Restaurant,Expense,Food,4160,Cash
+T0129,2025-07-10,Restaurant,Expense,Food,4429,Cash
+T0130,2025-07-09,Fuel / transport,Expense,Transport,6109,Debit Card
+T0131,2025-07-08,Course fee,Expense,Education,5787,Bank Transfer
+T0132,2025-07-18,Restaurant,Expense,Food,3249,Debit Card
+T0133,2025-07-02,Electricity / utilities,Expense,Bills,7564,Bank Transfer
+T0134,2025-07-22,Restaurant,Expense,Food,3587,Cash
+T0135,2025-07-12,Course fee,Expense,Education,6044,Bank Transfer
+T0136,2025-07-17,Groceries,Expense,Food,6115,Debit Card
+T0137,2025-07-03,Medical / pharmacy,Expense,Health,4852,Debit Card
+T0138,2025-07-19,Groceries,Expense,Food,8669,Cash
+T0139,2025-08-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0140,2025-08-15,Freelance project,Income,Freelancing,21331,Bank Transfer
+T0141,2025-08-09,Mobile and internet,Expense,Bills,2907,Debit Card
+T0142,2025-08-22,Clothing,Expense,Shopping,7933,Cash
+T0143,2025-08-19,Clothing,Expense,Shopping,8168,Debit Card
+T0144,2025-08-05,Fuel / transport,Expense,Transport,5363,Cash
+T0145,2025-08-26,Fuel / transport,Expense,Transport,5299,Debit Card
+T0146,2025-08-10,Groceries,Expense,Food,7404,Cash
+T0147,2025-08-06,Restaurant,Expense,Food,2831,Debit Card
+T0148,2025-08-12,Electricity / utilities,Expense,Bills,7202,Bank Transfer
+T0149,2025-08-04,Electricity / utilities,Expense,Bills,3393,Bank Transfer
+T0150,2025-08-23,Restaurant,Expense,Food,4360,Debit Card
+T0151,2025-08-15,Electricity / utilities,Expense,Bills,3601,Bank Transfer
+T0152,2025-08-16,Clothing,Expense,Shopping,7106,Cash
+T0153,2025-08-14,Fuel / transport,Expense,Transport,5172,Cash
+T0154,2025-08-21,Mobile and internet,Expense,Bills,3522,Debit Card
+T0155,2025-08-13,Mobile and internet,Expense,Bills,3550,Debit Card
+T0156,2025-08-20,Course fee,Expense,Education,6704,Debit Card
+T0157,2025-08-18,Mobile and internet,Expense,Bills,2357,Debit Card
+T0158,2025-08-25,Medical / pharmacy,Expense,Health,3155,Cash
+T0159,2025-09-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0160,2025-09-14,Groceries,Expense,Food,4931,Debit Card
+T0161,2025-09-23,Course fee,Expense,Education,4553,Debit Card
+T0162,2025-09-18,Clothing,Expense,Shopping,6663,Cash
+T0163,2025-09-06,Restaurant,Expense,Food,1447,Debit Card
+T0164,2025-09-25,Restaurant,Expense,Food,1616,Debit Card
+T0165,2025-09-04,Restaurant,Expense,Food,4322,Debit Card
+T0166,2025-09-03,Course fee,Expense,Education,3484,Bank Transfer
+T0167,2025-09-24,Groceries,Expense,Food,7563,Cash
+T0168,2025-09-17,Course fee,Expense,Education,2269,Debit Card
+T0169,2025-09-08,Electricity / utilities,Expense,Bills,6738,Bank Transfer
+T0170,2025-09-16,Electricity / utilities,Expense,Bills,8914,Bank Transfer
+T0171,2025-09-19,Clothing,Expense,Shopping,1534,Debit Card
+T0172,2025-09-20,Course fee,Expense,Education,6155,Bank Transfer
+T0173,2025-09-21,Medical / pharmacy,Expense,Health,2407,Cash
+T0174,2025-09-11,Medical / pharmacy,Expense,Health,1719,Debit Card
+T0175,2025-09-13,Household items,Expense,Household,4512,Debit Card
+T0176,2025-09-07,Medical / pharmacy,Expense,Health,1052,Cash
+T0177,2025-09-15,Course fee,Expense,Education,4130,Bank Transfer
+T0178,2025-10-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0179,2025-10-15,Freelance project,Income,Freelancing,8550,Bank Transfer
+T0180,2025-10-16,Clothing,Expense,Shopping,3522,Debit Card
+T0181,2025-10-12,Course fee,Expense,Education,6502,Debit Card
+T0182,2025-10-06,Groceries,Expense,Food,4527,Cash
+T0183,2025-10-23,Groceries,Expense,Food,5281,Cash
+T0184,2025-10-15,Electricity / utilities,Expense,Bills,7830,Bank Transfer
+T0185,2025-10-18,Medical / pharmacy,Expense,Health,3227,Debit Card
+T0186,2025-10-02,Entertainment,Expense,Entertainment,2964,Debit Card
+T0187,2025-10-25,Electricity / utilities,Expense,Bills,4050,Bank Transfer
+T0188,2025-10-14,Fuel / transport,Expense,Transport,3795,Debit Card
+T0189,2025-10-24,Household items,Expense,Household,1979,Cash
+T0190,2025-10-03,Electricity / utilities,Expense,Bills,6850,Bank Transfer
+T0191,2025-10-09,Mobile and internet,Expense,Bills,3562,Debit Card
+T0192,2025-10-05,Electricity / utilities,Expense,Bills,8531,Bank Transfer
+T0193,2025-10-04,Groceries,Expense,Food,5101,Debit Card
+T0194,2025-10-26,Mobile and internet,Expense,Bills,3662,Debit Card
+T0195,2025-10-07,Course fee,Expense,Education,6009,Bank Transfer
+T0196,2025-10-17,Household items,Expense,Household,2786,Cash
+T0197,2025-10-21,Medical / pharmacy,Expense,Health,2553,Cash
+T0198,2025-11-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0199,2025-11-10,Family allowance,Income,Allowance,12000,Cash
+T0200,2025-11-13,Restaurant,Expense,Food,4312,Debit Card
+T0201,2025-11-27,Restaurant,Expense,Food,2055,Cash
+T0202,2025-11-02,Clothing,Expense,Shopping,5546,Debit Card
+T0203,2025-11-26,Course fee,Expense,Education,5349,Debit Card
+T0204,2025-11-03,Course fee,Expense,Education,5071,Debit Card
+T0205,2025-11-19,Medical / pharmacy,Expense,Health,4733,Cash
+T0206,2025-11-11,Course fee,Expense,Education,2316,Debit Card
+T0207,2025-11-12,Clothing,Expense,Shopping,5058,Debit Card
+T0208,2025-11-21,Groceries,Expense,Food,6520,Debit Card
+T0209,2025-11-20,Entertainment,Expense,Entertainment,2080,Cash
+T0210,2025-11-23,Electricity / utilities,Expense,Bills,3275,Bank Transfer
+T0211,2025-11-17,Restaurant,Expense,Food,4407,Cash
+T0212,2025-11-25,Entertainment,Expense,Entertainment,3360,Cash
+T0213,2025-11-10,Medical / pharmacy,Expense,Health,920,Cash
+T0214,2025-11-07,Groceries,Expense,Food,7574,Cash
+T0215,2025-11-06,Restaurant,Expense,Food,3750,Debit Card
+T0216,2025-11-09,Groceries,Expense,Food,6504,Debit Card
+T0217,2025-11-16,Fuel / transport,Expense,Transport,6872,Cash
+T0218,2025-12-01,Monthly salary,Income,Salary,85000,Bank Transfer
+T0219,2025-12-15,Freelance project,Income,Freelancing,10608,Bank Transfer
+T0220,2025-12-14,Electricity / utilities,Expense,Bills,5875,Bank Transfer
+T0221,2025-12-09,Entertainment,Expense,Entertainment,3061,Cash
+T0222,2025-12-07,Fuel / transport,Expense,Transport,4724,Cash
+T0223,2025-12-27,Household items,Expense,Household,1463,Cash
+T0224,2025-12-21,Course fee,Expense,Education,1896,Bank Transfer
+T0225,2025-12-08,Clothing,Expense,Shopping,7394,Debit Card
+T0226,2025-12-15,Mobile and internet,Expense,Bills,1922,Bank Transfer
+T0227,2025-12-10,Household items,Expense,Household,2122,Debit Card
+T0228,2025-12-24,Groceries,Expense,Food,6170,Cash
+T0229,2025-12-06,Fuel / transport,Expense,Transport,3278,Debit Card
+T0230,2025-12-11,Electricity / utilities,Expense,Bills,4540,Bank Transfer
+T0231,2025-12-23,Electricity / utilities,Expense,Bills,2932,Bank Transfer
+T0232,2025-12-17,Electricity / utilities,Expense,Bills,7328,Bank Transfer
+T0233,2025-12-20,Restaurant,Expense,Food,4160,Cash
+T0234,2025-12-13,Fuel / transport,Expense,Transport,4465,Debit Card
+T0235,2025-12-18,Groceries,Expense,Food,8031,Debit Card
+T0236,2025-12-26,Course fee,Expense,Education,3784,Debit Card
+T0237,2025-12-16,Mobile and internet,Expense,Bills,3360,Bank Transfer
+T0036,2025-02-04,Entertainment,Expense,Entertainment,1702,Cash
