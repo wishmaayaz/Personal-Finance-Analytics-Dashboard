@@ -29,7 +29,15 @@ The Excel workbook also includes separate sheets for budgets and savings goals.
 - **GitHub:** Project documentation and version control.
 
 ## Project Features
+## Dashboard Preview
 
+### Financial Overview
+
+![Financial Overview](Screenshots/Financial_Overview.png)
+
+### Business Insights
+
+![Business Insights](Screenshots/Business_Insights.png)
 ### Data Analysis
 - Data cleaning and missing-value handling.
 - Duplicate transaction identification.
