@@ -29,6 +29,38 @@ The Excel workbook also includes separate sheets for budgets and savings goals.
 - **GitHub:** Project documentation and version control.
 
 ## Project Features
+
+### Data Analysis
+
+- Data cleaning and missing-value handling.
+- Duplicate transaction identification.
+- Income and expense analysis.
+- Category-wise expense analysis.
+- Monthly spending trend analysis.
+- Annual budget vs. actual expense comparison.
+
+### Power BI Dashboard
+
+**Page 1: Financial Overview**
+
+- Total Income
+- Total Expenses
+- Net Surplus
+- Expense Ratio
+- Surplus Rate
+- Annual Expenses by Category
+- Monthly Expense Trends
+- Annual Budget vs. Actual Expenses
+- Interactive Category and Type slicers.
+
+**Page 2: Business Insights**
+
+- Spending pattern analysis.
+- Income source analysis.
+- Budget monitoring.
+- Financial position analysis.
+- Analyst recommendations.
+
 ## Dashboard Preview
 
 ### Financial Overview
@@ -38,33 +70,6 @@ The Excel workbook also includes separate sheets for budgets and savings goals.
 ### Business Insights
 
 ![Business Insights](Screenshots/Business_Insights.png)
-### Data Analysis
-- Data cleaning and missing-value handling.
-- Duplicate transaction identification.
-- Income and expense analysis.
-- Category-wise expense analysis.
-- Monthly spending trend analysis.
-- Annual budget vs actual expense comparison.
-
-### Power BI Dashboard
-
-**Page 1: Financial Overview**
-- Total Income
-- Total Expenses
-- Net Surplus
-- Expense Ratio
-- Surplus Rate
-- Annual Expenses by Category
-- Monthly Expense Trends
-- Annual Budget vs Actual Expenses
-- Interactive Category and Type slicers.
-
-**Page 2: Business Insights**
-- Spending pattern analysis.
-- Income source analysis.
-- Budget monitoring.
-- Financial position analysis.
-- Analyst recommendations.
 
 ## Key Financial Results
 
@@ -106,10 +111,12 @@ Through this project, I practiced:
 - Interactive dashboard development.
 - Business insights and recommendations.
 
+## Project Files
+
+- **Dashboard:** Power BI `.pbix` file is available in the `Dashboard` folder.
+- **Screenshots:** Dashboard previews are available in the `Screenshots` folder.
+- **Dataset:** Excel and CSV files are available in the repository.
+
 ## Project Status
 
-**Power BI dashboard completed.**
-
-Documentation and portfolio presentation are being finalized.
-
-
+**Dashboard development and GitHub documentation completed. Portfolio presentation is in progress.**
