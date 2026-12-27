@@ -1,11 +1,13 @@
-# Personal Finance Analytics Project
+# Personal Finance Analytics Dashboard
 
 ## Project Overview
-This project focuses on analyzing personal financial transactions to understand income, expenses, spending patterns, and financial behavior.
 
-The goal is to explore financial data and generate useful insights that can support better budgeting and financial decisions.
+This project focuses on analyzing personal financial transactions to understand income, expenses, spending patterns, budget performance, and financial behavior.
+
+An interactive two-page Power BI dashboard was developed to transform financial transaction data into meaningful insights and support better financial decision-making.
 
 ## Dataset
+
 The project uses personal finance transaction data containing:
 
 - Transaction ID
@@ -18,19 +20,88 @@ The project uses personal finance transaction data containing:
 
 The Excel workbook also includes separate sheets for budgets and savings goals.
 
-## Tools
-- WPS Office (spreadsheet analysis)
-- GitHub (project documentation and version storage)
+## Tools & Technologies
 
-## Project Goals
-- Analyze total income and expenses.
-- Identify major spending categories.
-- Understand monthly spending trends.
-- Compare actual spending with budgets.
-- Explore savings goals.
-- Develop meaningful financial insights.
+- **WPS Office:** Initial data analysis and spreadsheet calculations.
+- **Power BI Desktop:** Interactive dashboard development.
+- **Power Query:** Data cleaning and transformation.
+- **DAX:** Financial calculations and measures.
+- **GitHub:** Project documentation and version control.
+
+## Project Features
+
+### Data Analysis
+- Data cleaning and missing-value handling.
+- Duplicate transaction identification.
+- Income and expense analysis.
+- Category-wise expense analysis.
+- Monthly spending trend analysis.
+- Annual budget vs actual expense comparison.
+
+### Power BI Dashboard
+
+**Page 1: Financial Overview**
+- Total Income
+- Total Expenses
+- Net Surplus
+- Expense Ratio
+- Surplus Rate
+- Annual Expenses by Category
+- Monthly Expense Trends
+- Annual Budget vs Actual Expenses
+- Interactive Category and Type slicers.
+
+**Page 2: Business Insights**
+- Spending pattern analysis.
+- Income source analysis.
+- Budget monitoring.
+- Financial position analysis.
+- Analyst recommendations.
+
+## Key Financial Results
+
+| Metric | Result |
+|---|---:|
+| Total Transactions | 237 |
+| Total Income | PKR 1,140,543 |
+| Total Expenses | PKR 926,080 |
+| Net Surplus | PKR 214,463 |
+| Expense Ratio | 81.2% |
+| Surplus Rate | 18.8% |
+| Annual Budget | PKR 582,000 |
+| Budget Overrun | PKR 344,080 |
+
+## Key Business Insights
+
+- Food is the largest expense category, accounting for approximately 27.5% of total expenses.
+- Food and Bills together represent approximately 51.9% of total expenses.
+- Salary contributes approximately 89.4% of recorded income.
+- Actual expenses exceed the annual budget by PKR 344,080.
+- Recorded income exceeds expenses, resulting in a net surplus of PKR 214,463.
+
+## Recommendations
+
+1. Investigate spending patterns in Food and Bills categories.
+2. Review budget allocations based on actual spending.
+3. Explore opportunities to diversify income sources.
+4. Monitor monthly financial performance regularly.
+
+## Learning Outcomes
+
+Through this project, I practiced:
+
+- Data cleaning and preparation.
+- Exploratory Data Analysis (EDA).
+- Financial KPI calculations.
+- DAX measures.
+- Data modeling and relationships.
+- Interactive dashboard development.
+- Business insights and recommendations.
 
 ## Project Status
-In Progress 🚧
 
-More analysis, visualizations, and findings will be added as the project develops.
+**Power BI dashboard completed.**
+
+Documentation and portfolio presentation are being finalized.
+
+
